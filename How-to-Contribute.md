@@ -5,7 +5,7 @@ Saying "nothing's there to stop you" doesn't always mean you're free to make cha
 - spread misinformation and inaccurate content,
 - delete any dot files (.nvmrc, .gitattributes, etc), and most importantly;
 - **touch .vuepress/config.js**.
-Wanna change something? Sure! Just let one of these people know: [Xephyrion](https://github.com/cryojet), [Ellionoir Tunnicliff](https://github.com/crystall1nedev), [CriticalRange](https://github.com/CriticalRange), or [DuyKhanhTran](https://github.com/khanhduytran0).
+Wanna change something? Sure! Just let one of these people know: [Vinn](https://github.com/xscnev), [Ellionoir Tunnicliff](https://github.com/crystall1nedev), [CriticalRange](https://github.com/CriticalRange), or [DuyKhanhTran](https://github.com/khanhduytran0).
 # Speak with us!
 If you want to be in touch with the head maintainers of this wiki, they can be contacted on either:
 ## GitHub
