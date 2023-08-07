@@ -5,10 +5,10 @@ Saying "nothing's there to stop you" doesn't always mean you're free to make cha
 - spread misinformation and inaccurate content,
 - delete any dot files (.nvmrc, .gitattributes, etc), and most importantly;
 - **touch .vuepress/config.js**.
-Wanna change something? Sure! Just let one of these people know: [Veu](https://github.com/lunaveux), [Eva Luna](https://github.com/crystall1nedev), [Aerolome](https://github.com/GaucovyAero), or [DuyKhanhTran](https://github.com/khanhduytran0).
+Wanna change something? Sure! Just let one of these people know: [Veu L.](https://github.com/lunaveux), [Eva Luna](https://github.com/crystall1nedev), [Aerolome](https://github.com/GaucovyAero), or [DuyKhanhTran](https://github.com/khanhduytran0).
 # Speak with us!
 If you want to be in touch with the head maintainers of this wiki, they can be contacted on either:
 ## GitHub
-Head over to this [issue]().
+Head over to this [issue](https://github.com/PojavLauncherTeam/pojavlauncherteam.github.io/issues/67).
 ## Discord
 Most of the maintainers are active on the [PojavLauncher discord server](). Feel free to join, and head to the `#community-development` channel.
