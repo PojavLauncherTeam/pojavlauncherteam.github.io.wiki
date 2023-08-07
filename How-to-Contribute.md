@@ -9,6 +9,6 @@ Wanna change something? Sure! Just let one of these people know: [Veu](https://g
 # Speak with us!
 If you want to be in touch with the head maintainers of this wiki, they can be contacted on either:
 ## GitHub
-Open up an [issue](https://github.com/PojavLauncherTeam/pojavlauncherteam.github.io/issues) to speak up about the current issues and the lackings of this wiki. Pretty sure they'll look onto it.
+Head over to this [issue]().
 ## Discord
-Most of the maintainers are active on the [PojavLauncher discord server](). Feel free to join, and head to this [thread]() to speak up about ideas!
+Most of the maintainers are active on the [PojavLauncher discord server](). Feel free to join, and head to the `#community-development` channel.
