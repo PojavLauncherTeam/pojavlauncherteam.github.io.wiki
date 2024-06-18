@@ -1,4 +1,4 @@
-# Contributing to the Wiki
+# Contributing to the Wiki.
 To start improving the wiki, open a pull request on this repository. From there, you can do stuff from improving a specific documentation or changing screenshots. Nothing's there to stop you!
 ## Before contributing, know these first.
 Saying "nothing's there to stop you" doesn't always mean you're free to make changes. As mentioned, you are **not allowed to:**
